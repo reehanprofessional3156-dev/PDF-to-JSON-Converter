@@ -1,2 +1,58 @@
-# PDF-to-JSON-Converter
+PDF-to-JSON Converter
+
 A Python-based pipeline to convert PDF documents into structured JSON output.
+
+Overview
+
+PDF-to-JSON Converter is a project that processes PDF documents and generates structured JSON data.
+
+Features
+
+- PDF-to-JSON conversion pipeline
+- Structured JSON output
+- Downloadable output file
+- Working Version 1 prototype
+
+Workflow
+
+1. Provide a PDF document.
+2. Process the PDF through the pipeline.
+3. Extract document content.
+4. Convert the extracted content into JSON.
+5. Generate "output.json".
+
+Output
+
+The pipeline generates an "output.json" file containing the processed data.
+
+Project Status
+
+Version 1 — Working Prototype
+
+The pipeline is functional, and "output.json" has been successfully generated and downloaded.
+
+Future Improvements
+
+- Improve extraction accuracy
+- Add error handling
+- Support complex PDF layouts
+- Add JSON validation
+- Support batch processing
+
+Technologies
+
+- Python
+- JSON
+- PDF processing
+
+Limitations
+
+The quality of extracted data may depend on the PDF document's structure and formatting.
+
+Author
+
+Reehan
+
+License
+
+Not specified.
