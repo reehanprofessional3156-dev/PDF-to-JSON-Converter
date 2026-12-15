@@ -1,0 +1,7 @@
+NEXUS AI Regression Test Report
+Status: Pending verification
+Total tests: 47
+Passed: Not verified
+Failed: Not verified
+Errors: Not verified
+Pass rate: Not verified
