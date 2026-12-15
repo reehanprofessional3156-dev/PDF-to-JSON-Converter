@@ -27,17 +27,21 @@ The pipeline generates an "output.json" file containing the processed data.
 
 Project Status
 
-Version 1 — Working Prototype
+PDF-to-JSON Converter V1
 
-The pipeline is functional, and "output.json" has been successfully generated and downloaded.
+Status: Functional Prototype
+
+A functional pipeline that extracts data from PDF files and converts it into structured JSON format. The generated "output.json" file was successfully created and downloaded.
 
 Future Improvements
 
 - Improve extraction accuracy
-- Add error handling
+- Add robust error handling
 - Support complex PDF layouts
-- Add JSON validation
-- Support batch processing
+- Implement JSON validation
+- Add batch processing support
+
+
 
 Technologies
 
