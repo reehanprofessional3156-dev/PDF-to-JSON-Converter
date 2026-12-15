@@ -59,3 +59,8 @@ Not specified.
 ## Google Colab Notebook
 
 [Open PDF-to-JSON Converter V1](PDF_to_JSON_Converter_V1.ipynb)
+## Certifications
+
+- Diploma in Computer Applications (DCA) — SRM Computer Center (2024)
+- [View Certificate](SRM_DCA_Certificate.jpg)
+- McKinsey.org Forward Certificate — Pending (The certificate has not been issued yet.)
